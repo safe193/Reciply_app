@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "806926186249",
+    "project_id": "reciply-2d71f",
+    "storage_bucket": "reciply-2d71f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806926186249:android:7695a0858e0a7162d6c5d8",
+        "android_client_info": {
+          "package_name": "com.example.reciply"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "806926186249-g78435p5fcegobtlkevtuh39n9pnklbs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reciply",
+            "certificate_hash": "d3ceea7095dced52c947a11dec768682977768d5"
+          }
+        },
+        {
+          "client_id": "806926186249-qpd5gbma4tmqv9n7s35138t49lea8vvi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs_Fg_9Pu2j68FOP-HX94b0s-sCJsKIjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "806926186249-qpd5gbma4tmqv9n7s35138t49lea8vvi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "806926186249-schrslkhivijrlgkbii7l5h11h2b9iij.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.reciply"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
